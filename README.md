@@ -1,0 +1,2 @@
+# ocr-web
+PASAR DE IMAGENES A TEXTO
